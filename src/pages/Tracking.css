@@ -1,0 +1,260 @@
+.tracking-page {
+  width: 100%;
+  background: #ffffff;
+}
+
+.tracking-hero {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.tracking-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(23, 38, 66, 0.55),
+    rgba(23, 38, 66, 0.12)
+  );
+}
+
+.tracking-container {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 35px 6%;
+  display: grid;
+  grid-template-columns: 400px minmax(0, 400px);
+  align-items: start;
+  justify-content: space-between;
+  gap: 45px;
+}
+
+/* TRACKING FORM */
+
+.tracking-card {
+  width: 100%;
+  padding: 25px 22px 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.16);
+}
+
+.tracking-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-bottom: 1px solid #e8e8e8;
+  margin-bottom: 24px;
+}
+
+.tracking-tabs button {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 15px 5px;
+  color: #888888;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tracking-tabs button.active {
+  color: #172642;
+  font-weight: 700;
+}
+
+.tracking-tabs button.active::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: #16b5a5;
+}
+
+.tracking-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tracking-card input {
+  width: 100%;
+  height: 52px;
+  padding: 0 15px;
+  border: 1px solid #c9c9c9;
+  border-radius: 9px;
+  outline: none;
+  background: #ffffff;
+  color: #202124;
+  font-family: inherit;
+  font-size: 14px;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.tracking-card input:focus {
+  border-color: #16b5a5;
+  box-shadow: 0 0 0 3px rgba(22, 181, 165, 0.1);
+}
+
+.tracking-card input::placeholder {
+  color: #858585;
+}
+
+.tracking-submit {
+  width: 100%;
+  min-height: 54px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 8px;
+  background: #172642;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.tracking-submit:hover {
+  background: #16b5a5;
+  transform: translateY(-2px);
+}
+
+.tracking-message {
+  margin: 3px 0 0;
+  color: #172642;
+  background: #eaf9f7;
+  padding: 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.tracking-card-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+  color: #929292;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* RIGHT SIDE CONTENT */
+
+.tracking-caption {
+  width: 100%;
+  max-width: 400px;
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.tracking-caption > span {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.tracking-caption h1 {
+  max-width: 390px;
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: clamp(25px, 2.5vw, 32px);
+  line-height: 1.15;
+  letter-spacing: -0.8px;
+  font-weight: 750;
+}
+
+.tracking-caption p {
+  max-width: 340px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.95);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .tracking-container {
+    grid-template-columns: 340px minmax(0, 320px);
+    gap: 25px;
+  }
+
+  .tracking-caption h1 {
+    font-size: 27px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .tracking-hero {
+    min-height: auto;
+    background-position: 62% center;
+  }
+
+  .tracking-overlay {
+    background: rgba(23, 38, 66, 0.55);
+  }
+
+  .tracking-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 60px 20px;
+    max-width: 460px;
+  }
+
+  .tracking-card {
+    padding: 22px 17px;
+  }
+
+  .tracking-caption {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .tracking-caption h1 {
+    max-width: 100%;
+    font-size: 32px;
+    letter-spacing: -1px;
+  }
+
+  .tracking-caption p {
+    font-size: 14px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 380px) {
+  .tracking-tabs button {
+    font-size: 12px;
+  }
+
+  .tracking-caption h1 {
+    font-size: 29px;
+  }
+}

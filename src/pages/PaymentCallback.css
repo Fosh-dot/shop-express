@@ -1,0 +1,121 @@
+.payment-callback-page {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 70px 20px;
+  background: #f5f6f7;
+}
+
+.payment-callback-card {
+  width: 100%;
+  max-width: 540px;
+  padding: 55px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 12px 45px rgba(23, 38, 66, 0.06);
+}
+
+.payment-callback-icon {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.payment-callback-icon.verifying {
+  color: #16b5a5;
+  background: #e8f8f6;
+}
+
+.payment-callback-icon.verifying svg {
+  animation: payment-spin 1.2s linear infinite;
+}
+
+.payment-callback-icon.success {
+  color: #16a085;
+  background: #e8f8f1;
+}
+
+.payment-callback-icon.failed {
+  color: #d64545;
+  background: #fff0f0;
+}
+
+.payment-callback-label {
+  display: block;
+  margin-bottom: 12px;
+  color: #16a085;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.payment-callback-label.failed-label {
+  color: #d64545;
+}
+
+.payment-callback-card h1 {
+  margin: 0 0 15px;
+  color: #172642;
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 600;
+}
+
+.payment-callback-card p {
+  margin: 0 auto 15px;
+  max-width: 410px;
+  color: #626b78;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.payment-callback-small {
+  display: block;
+  margin-top: 18px;
+  color: #89919c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.payment-callback-button {
+  min-height: 52px;
+  margin-top: 28px;
+  padding: 0 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #172642;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.payment-callback-button:hover {
+  background: #16b5a5;
+}
+
+@keyframes payment-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 600px) {
+  .payment-callback-page {
+    padding: 45px 16px;
+  }
+
+  .payment-callback-card {
+    padding: 42px 22px;
+  }
+}

@@ -1,0 +1,271 @@
+.policy-page {
+  background: #f5f6f7;
+  min-height: 100vh;
+  padding: 65px 24px 90px;
+  color: #202124;
+}
+
+.policy-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.policy-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #172642;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 42px;
+  transition: color 0.2s ease;
+}
+
+.policy-back-link:hover {
+  color: #16b5a5;
+}
+
+.policy-header {
+  margin-bottom: 38px;
+}
+
+.policy-eyebrow {
+  display: inline-block;
+  color: #16b5a5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.policy-header h1 {
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: 750;
+  letter-spacing: -2px;
+  line-height: 1.1;
+  color: #172642;
+  margin: 0 0 17px;
+}
+
+.policy-header > p {
+  max-width: 650px;
+  color: #687180;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.policy-updated {
+  display: inline-block;
+  color: #8a929e;
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.policy-guarantee {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  background: #172642;
+  color: #fff;
+  padding: 32px;
+  border-radius: 12px;
+  margin-bottom: 45px;
+}
+
+.policy-guarantee-icon {
+  width: 58px;
+  height: 58px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #16b5a5;
+  background: rgba(22, 181, 165, 0.13);
+  border-radius: 12px;
+}
+
+.policy-guarantee span {
+  color: #16b5a5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.policy-guarantee h2 {
+  font-size: 21px;
+  margin: 8px 0;
+  font-weight: 650;
+}
+
+.policy-guarantee p {
+  color: #c6ceda;
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.policy-content {
+  background: #fff;
+  padding: 15px 40px;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+}
+
+.policy-section {
+  padding: 27px 0;
+  border-bottom: 1px solid #edf0f2;
+}
+
+.policy-section:last-child {
+  border-bottom: none;
+}
+
+.policy-section h2 {
+  color: #172642;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.policy-section p {
+  color: #687180;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0 0 12px;
+}
+
+.policy-section p:last-child {
+  margin-bottom: 0;
+}
+
+.policy-section ul {
+  padding-left: 22px;
+  margin: 12px 0 0;
+}
+
+.policy-section li {
+  color: #687180;
+  font-size: 14px;
+  line-height: 1.9;
+  padding-left: 5px;
+  margin-bottom: 6px;
+}
+
+.policy-section li::marker {
+  color: #16b5a5;
+}
+
+.policy-contact {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  border: 1px solid #e9ecef;
+  border-radius: 12px;
+  padding: 28px;
+  margin-top: 30px;
+}
+
+.policy-contact-icon {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #16b5a5;
+  background: #e8f8f6;
+  border-radius: 10px;
+}
+
+.policy-contact h2 {
+  color: #172642;
+  font-size: 17px;
+  margin: 0 0 6px;
+}
+
+.policy-contact p {
+  color: #687180;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.policy-contact a {
+  color: #16a797;
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.policy-contact a:hover {
+  text-decoration: underline;
+}
+
+.policy-footer-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  color: #7c8794;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+.policy-footer-note svg {
+  color: #16b5a5;
+}
+
+@media (max-width: 600px) {
+  .policy-page {
+    padding: 38px 17px 65px;
+  }
+
+  .policy-back-link {
+    margin-bottom: 32px;
+  }
+
+  .policy-header h1 {
+    letter-spacing: -1.5px;
+  }
+
+  .policy-header > p {
+    font-size: 14px;
+  }
+
+  .policy-guarantee {
+    align-items: flex-start;
+    gap: 15px;
+    padding: 23px 19px;
+  }
+
+  .policy-guarantee-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .policy-guarantee h2 {
+    font-size: 17px;
+  }
+
+  .policy-content {
+    padding: 8px 21px;
+  }
+
+  .policy-section {
+    padding: 23px 0;
+  }
+
+  .policy-section h2 {
+    font-size: 16px;
+  }
+
+  .policy-section p,
+  .policy-section li {
+    font-size: 13px;
+  }
+
+  .policy-contact {
+    align-items: flex-start;
+    padding: 22px 17px;
+  }
+}

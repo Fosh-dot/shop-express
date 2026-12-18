@@ -1,0 +1,197 @@
+/* ==========================================
+   SHOP EXPRESS PRODUCT REVIEWS
+========================================== */
+
+.product-reviews {
+  padding: 85px 7%;
+  background: #f5f6f7;
+}
+
+/* ==========================================
+   REVIEWS HEADING
+========================================== */
+
+.reviews-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.reviews-heading > span {
+  color: #16b5a5;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.reviews-heading h2 {
+  font-size: 38px;
+  margin: 13px 0;
+  letter-spacing: -1.5px;
+  color: #172642;
+}
+
+.reviews-rating {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.review-stars,
+.review-card-stars {
+  display: flex;
+  color: #e6ad22;
+  gap: 3px;
+}
+
+.review-stars svg {
+  width: 17px;
+  height: 17px;
+}
+
+.reviews-rating p {
+  color: #777777;
+  font-size: 12px;
+}
+
+/* ==========================================
+   REVIEWS GRID
+========================================== */
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+/* ==========================================
+   REVIEW CARD
+========================================== */
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 5px;
+  transition: 0.3s ease;
+  min-width: 0;
+}
+
+.review-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(23, 38, 66, 0.06);
+}
+
+.review-card-stars svg {
+  width: 15px;
+  height: 15px;
+}
+
+.review-card h3 {
+  font-size: 16px;
+  margin: 20px 0 12px;
+  color: #172642;
+  line-height: 1.5;
+}
+
+.review-text {
+  color: #777777;
+  font-size: 13px;
+  line-height: 1.9;
+  flex: 1;
+  overflow-wrap: break-word;
+}
+
+/* ==========================================
+   REVIEW AUTHOR
+========================================== */
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #eeeeee;
+}
+
+.review-avatar {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e5f7f4;
+  color: #16b5a5;
+  border-radius: 50%;
+  font-weight: 700;
+}
+
+.review-author strong,
+.review-author span {
+  display: block;
+}
+
+.review-author strong {
+  font-size: 12px;
+  color: #172642;
+}
+
+.review-author span {
+  color: #999999;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .product-reviews {
+    padding: 75px 5%;
+  }
+
+  .reviews-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 550px) {
+  .product-reviews {
+    padding: 65px 6%;
+  }
+
+  .reviews-heading {
+    margin-bottom: 35px;
+  }
+
+  .reviews-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .reviews-heading h2 {
+    font-size: 30px;
+  }
+
+  .review-card {
+    padding: 24px;
+  }
+
+  .review-card h3 {
+    font-size: 15px;
+  }
+
+  .review-text {
+    font-size: 13px;
+  }
+}

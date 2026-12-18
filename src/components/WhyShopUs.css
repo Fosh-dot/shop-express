@@ -1,0 +1,93 @@
+.why-shop-section {
+  padding: 90px 7%;
+  background: #fff;
+}
+
+.why-shop-heading {
+  text-align: center;
+  max-width: 550px;
+  margin: 0 auto 55px;
+}
+
+.why-shop-heading span {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #b58a24;
+}
+
+.why-shop-heading h2 {
+  font-size: clamp(30px, 4vw, 42px);
+  margin: 15px 0;
+  letter-spacing: -1.5px;
+  color: #171717;
+}
+
+.why-shop-heading p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.benefit-card {
+  padding: 35px 22px;
+  text-align: center;
+  border: 1px solid #eee;
+  transition: 0.3s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-5px);
+  border-color: #e8a900;
+}
+
+.benefit-icon {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f8f5ec;
+  color: #b58a24;
+  border-radius: 50%;
+}
+
+.benefit-icon svg {
+  width: 23px;
+  height: 23px;
+}
+
+.benefit-card h3 {
+  font-size: 15px;
+  margin-bottom: 12px;
+  color: #171717;
+}
+
+.benefit-card p {
+  color: #777;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .why-shop-section {
+    padding: 65px 6%;
+  }
+
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+}
