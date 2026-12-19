@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import CurrencyContext from "./currencyStore";
 
+const API_URL = (
+  import.meta.env.VITE_API_URL || "http://localhost:5000/api"
+).replace(/\/+$/, "");
+
 const CurrencyProvider = ({ children }) => {
   const [currencies, setCurrencies] = useState([]);
 
@@ -16,7 +20,11 @@ const CurrencyProvider = ({ children }) => {
   useEffect(() => {
     const fetchCurrencies = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/currencies");
+        const response = await fetch(`${API_URL}/currencies`);
+
+        if (!response.ok) {
+          throw new Error("Unable to fetch currencies.");
+        }
 
         const data = await response.json();
 
@@ -50,9 +58,11 @@ const CurrencyProvider = ({ children }) => {
   useEffect(() => {
     const fetchExchangeRates = async () => {
       try {
-        const response = await fetch(
-          "http://localhost:5000/api/exchange-rates",
-        );
+        const response = await fetch(`${API_URL}/exchange-rates`);
+
+        if (!response.ok) {
+          throw new Error("Unable to fetch exchange rates.");
+        }
 
         const data = await response.json();
 
